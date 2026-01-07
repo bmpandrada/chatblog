@@ -1,8 +1,7 @@
-import React from "react";
+import React, { useEffect } from "react"
 
-function Container({ children, wide }) {
-  const isNarrow = wide ? "" : "container--narrow";
-  return <div class={`container py-md-5  ${isNarrow}`}>{children}</div>;
+function Container(props) {
+  return <div className={"container py-md-5 " + (props.wide ? "" : "container--narrow")}>{props.children}</div>
 }
 
-export default Container;
+export default Container
