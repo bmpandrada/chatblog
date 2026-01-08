@@ -32,7 +32,7 @@ function ViewSinglePost() {
 
       <p className='text-muted small mb-4'>
         <a href='#'>
-          <img className='avatar-tiny' src='https://gravatar.com/avatar/b9408a09298632b5151200f3449434ef?s=128' />
+          <img className='avatar-tiny' src={isPost.author?.avatar} />
         </a>
         Posted by <a href='#'>{isPost.author?.username}</a> on {new Date().toDateString(isPost.createdDate)}
       </p>
